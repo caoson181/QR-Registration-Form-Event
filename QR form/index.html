@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Events</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h2>🎉 Upcoming Online Events</h2>
+
+    <div class="grid">
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtz9POxgbEbgNOqpJhATKijwbcM8JS38cNRA&s" />
+        <div class="info">
+          <h3>Tech Innovation Summit</h3>
+          <p><b>Date:</b> Dec 10, 2025</p>
+          <p><b>Time:</b> 10:00 AM - 12:00 PM</p>
+          <p><b>Venue:</b> Online (Zoom)</p>
+          <button
+            onclick="
+              openQR(
+                'Tech Innovation Summit',
+                'Dec 10, 2025',
+                '10:00 AM - 12:00 PM',
+              )
+            "
+          >
+            Check In
+          </button>
+        </div>
+      </div>
+
+      <!-- Event 2 -->
+      <div class="card">
+        <img src="https://certiprof.com/cdn/shop/articles/DIGITAL_MARKETING_BY_CERTIPROF.webp?v=1742398487" />
+        <div class="info">
+          <h3>Digital Marketing Workshop</h3>
+          <p><b>Date:</b> Dec 11, 2025</p>
+          <p><b>Time:</b> 2:00 PM - 4:00 PM</p>
+          <p><b>Venue:</b> Online (Zoom)</p>
+          <button
+            onclick="
+              openQR(
+                'Digital Marketing Workshop',
+                'Dec 11, 2025',
+                '2:00 PM - 4:00 PM',
+              )
+            "
+          >
+            Check In
+          </button>
+        </div>
+      </div>
+
+      <!-- Event 3 -->
+      <div class="card">
+        <img src="https://fullsailleadership.com/wp-content/uploads/2021/08/benefits-leadership-development-1030x541.png" />
+        <div class="info">
+          <h3>Leadership & Team Building</h3>
+          <p><b>Date:</b> Dec 12, 2025</p>
+          <p><b>Time:</b> 9:00 AM - 11:00 AM</p>
+          <p><b>Venue:</b> Online (Google Meet)</p>
+          <button
+            onclick="
+              openQR(
+                'Leadership & Team Building',
+                'Dec 12, 2025',
+                '9:00 AM - 11:00 AM',
+              )
+            "
+          >
+            Check In
+          </button>
+        </div>
+      </div>
+
+      <!-- Event 4 -->
+      <div class="card">
+        <img src="https://it.ctim.edu.vn/uploads/images/T3_2023/111718_Nganh_Cong_nghe_thong_tin.jpg" />
+        <div class="info">
+          <h3>AI & Machine Learning Bootcamp</h3>
+          <p><b>Date:</b> Dec 13, 2025</p>
+          <p><b>Time:</b> 1:00 PM - 3:00 PM</p>
+          <p><b>Venue:</b> Online (Zoom)</p>
+          <button
+            onclick="
+              openQR(
+                'AI & Machine Learning Bootcamp',
+                'Dec 13, 2025',
+                '1:00 PM - 3:00 PM',
+              )
+            "
+          >
+            Check In
+          </button>
+        </div>
+      </div>
+
+      <!-- Event 5 -->
+      <div class="card">
+        <img src="https://hoanghamobile.com/tin-tuc/wp-content/uploads/2024/04/anh-bien.jpg" />
+        <div class="info">
+          <h3>Entrepreneurship Talk</h3>
+          <p><b>Date:</b> Dec 14, 2025</p>
+          <p><b>Time:</b> 5:00 PM - 6:30 PM</p>
+          <p><b>Venue:</b> Online (Zoom)</p>
+          <button
+            onclick="
+              openQR(
+                'Entrepreneurship Talk',
+                'Dec 14, 2025',
+                '5:00 PM - 6:30 PM',
+              )
+            "
+          >
+            Check In
+          </button>
+        </div>
+      </div>
+
+      <!-- Event 6 -->
+      <div class="card">
+        <img src="https://media.techmaster.vn/api/static/c2m5ou451cob24f6skeg/c4rcjcc51co2c599sr30" />
+        <div class="info">
+          <h3>UI/UX Design Conference</h3>
+          <p><b>Date:</b> Dec 15, 2025</p>
+          <p><b>Time:</b> 7:00 PM - 9:00 PM</p>
+          <p><b>Venue:</b> Online (Google Meet)</p>
+          <button
+            onclick="
+              openQR(
+                'UI/UX Design Conference',
+                'Dec 15, 2025',
+                '7:00 PM - 9:00 PM',
+              )
+            "
+          >
+            Check In
+          </button>
+        </div>
+      </div>
+
+      <!-- Event 7 -->
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2mxz13m8GrD6EAGt3vzz2tlG5UhcYDSjhyA&s" />
+        <div class="info">
+          <h3>Cybersecurity Fundamentals</h3>
+          <p><b>Date:</b> Dec 16, 2025</p>
+          <p><b>Time:</b> 3:00 PM - 5:00 PM</p>
+          <p><b>Venue:</b> Online (Microsoft Teams)</p>
+          <button
+            onclick="
+              openQR(
+                'Cybersecurity Fundamentals',
+                'Dec 16, 2025',
+                '3:00 PM - 5:00 PM',
+              )
+            "
+          >
+            Check In
+          </button>
+        </div>
+      </div>
+
+      <!-- Event 8 -->
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYQ-MjOuU7z-T-hc158IKEdo-3WEydtbgVOg&s" />
+        <div class="info">
+          <h3>Cloud Computing Essentials</h3>
+          <p><b>Date:</b> Dec 17, 2025</p>
+          <p><b>Time:</b> 8:00 AM - 10:00 AM</p>
+          <p><b>Venue:</b> Online (Zoom)</p>
+          <button
+            onclick="
+              openQR(
+                'Cloud Computing Essentials',
+                'Dec 17, 2025',
+                '8:00 AM - 10:00 AM',
+              )
+            "
+          >
+            Check In
+          </button>
+        </div>
+      </div>
+
+      <!-- Event 9 -->
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz_rLGqrIduC7c3WhZQCx6a6BuU6H6ewrcPA&s" />
+        <div class="info">
+          <h3>Data Science & Analytics Talk</h3>
+          <p><b>Date:</b> Dec 18, 2025</p>
+          <p><b>Time:</b> 6:00 PM - 8:00 PM</p>
+          <p><b>Venue:</b> Online (Google Meet)</p>
+          <button
+            onclick="
+              openQR(
+                'Data Science & Analytics Talk',
+                'Dec 18, 2025',
+                '6:00 PM - 8:00 PM',
+              )
+            "
+          >
+            Check In
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- QR Modal -->
+    <div id="qrModal" class="modal">
+      <div class="modal-content">
+        <h2>Event Check-In</h2>
+        <p id="eventName"></p>
+        <p id="eventTime"></p>
+
+        <img id="qrImage" />
+
+        <button class="close-btn" onclick="closeQR()">Close</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
